@@ -1,0 +1,417 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* CSS reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-weight: normal;
+}
+
+body {
+    font-size: 16px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+main {
+    min-height: 100vh;
+    margin: 40px;
+    padding-top: 50px;
+    padding-bottom: 60px;
+}
+
+ol,
+ul {
+    list-style: none;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+
+    /* generelt */
+}
+
+h1 {
+    text-align: center;
+    color: rgba(38, 59, 78, 0.4);
+    margin-bottom: 20px;
+    font-size: 40px;
+    text-transform: uppercase;
+    font-family: 'Courier New', Courier, monospace;
+
+
+}
+
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+li {
+    padding: 12px;
+}
+
+@media (max-width:476px) {
+    .fa-solid {
+        display: none;
+    }
+}
+
+p {
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+
+/* navbar */
+.nav {
+    background-color: rgb(45, 69, 95);
+    min-height: 50px;
+    align-content: center;
+}
+
+.nav>ul {
+    display: flex;
+    justify-content: space-around;
+}
+
+.nav a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-size: 17px;
+    padding: 10px;
+}
+
+.nav a:hover {
+    background-color: rgba(255, 255, 255, 0.3);
+    border-radius: 20px;
+    animation-delay: 3ms;
+}
+
+/* Footer */
+footer {
+    background-color: rgb(45, 69, 95);
+    min-height: 180px;
+
+}
+
+footer>ul {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    color: rgb(255, 255, 255);
+}
+
+/* Hjem */
+.velkommen img {
+    max-height: 250px;
+    border-radius: 30%;
+}
+
+.velkommen h1 {
+    padding: 70px;
+}
+.velkommen {
+    background-color: rgb(229, 241, 245);
+    min-height: 600px;
+    margin-bottom: 70px;
+}
+
+.velkommen-flex {
+    padding-left: 50px;
+    display: flex;
+    flex: 1/1/1;
+    gap: 30px;
+    max-width: 700px;
+    align-items: center;
+    background-color: rgb(212, 232, 241);
+    border-radius: 40%;
+    margin-left: 170px;
+
+}
+
+@media (max-width:520px) {
+    .velkommen img {
+        max-height: 200px;
+    }
+
+    .velkommen-flex {
+        gap: 0px;
+        margin: 30px; */
+    }
+
+    .velkommen {
+        min-height: 600px;
+    }
+}
+
+.hjem-flex {
+    display: flex;
+    margin-right: 70px;
+    margin-left: 70px;
+    justify-content: center;
+    gap: 70px;
+}
+
+h4 {
+    font-size: 22px;
+}
+
+.hjem-flex img {
+    border-radius: 100%;
+    opacity: 0.9;
+    padding: 20px;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    min-height: 210px;
+
+}
+
+.boks1 {
+    background-color: rgb(255, 238, 219);
+    text-align: center;
+    border: 9px solid rgba(186, 138, 121, 0.4);
+    color: rgb(88, 108, 96);
+    flex: 1 1 auto;
+    max-width: 400px;
+    box-shadow: 20px 30px 40px rgba(0, 0, 0, 0.3);
+    border-radius: 20px;
+}
+
+.boks2 {
+    background-color: rgb(241, 235, 214);
+    text-align: center;
+    border: 9px solid rgb(112, 128, 110, 0.2);
+    color: rgb(186, 134, 121);
+    flex: 1 1 auto;
+    max-width: 400px;
+    max-height: fit-content;
+    box-shadow: 20px 30px 40px rgba(0, 0, 0, 0.3);
+    border-radius: 20px;
+}
+
+@media (max-width:850px) {
+    .hjem-flex {
+        flex-direction: column;
+    }
+
+    .boks1,
+    .boks2 {
+        max-width: 90%;
+    }
+}
+
+/* timeplan */
+.timeplan {
+    font-size: 18px;
+    border-collapse: collapse;
+    margin: 0 auto;
+}
+
+thead {
+    background-color: lightblue;
+}
+
+.tid {
+    background-color: lightgrey;
+
+}
+
+td,
+th {
+    text-align: center;
+    border: 2px solid rgb(38, 59, 78);
+    padding: 15px;
+    white-space: nowrap;
+}
+
+.par-odde-row td {
+    border-left: 2px solid rgb(141, 160, 178);
+    border-right: 2px solid rgb(141, 160, 178);
+}
+
+.IT {
+    background-color: rgb(204, 229, 255);
+}
+
+.Matte {
+    background-color: rgb(255, 204, 204);
+}
+
+.Bio {
+    background-color: rgb(204, 255, 204);
+}
+
+.Spansk {
+    background-color: rgb(255, 229, 204);
+}
+
+.Kroppsøving {
+    background-color: rgb(255, 255, 204);
+}
+
+.Norsk {
+    background-color: antiquewhite;
+}
+
+.Kjemi {
+    background-color: rgb(229, 204, 255);
+}
+
+.Historie {
+    background-color: aliceblue;
+}
+
+.KT {
+    background-color: lightpink;
+}
+
+.Historie {
+    background-color: aliceblue;
+}
+
+@media (max-width: 810px) {
+    .timeplan {
+        display: block;
+        overflow: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+}
+
+/* Interesser */
+.interesse-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 200px);
+    grid-template-rows: repeat(4, 260px);
+    gap: 10px;
+    row-gap: 50px;
+    justify-content: center;
+}
+
+h2 {
+    font-size: 20px;
+}
+
+.interesse-grid div {
+    border: rgb(241, 235, 214) 7px solid;
+    color: rgb(117, 60, 16);
+    background-color: rgb(202, 206, 166);
+    font-size: 16px;
+    overflow: hidden;
+    border-radius: 9;
+}
+
+.interesse-grid img {
+    height: 100%;
+    width: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center center;
+}
+
+.musikk {
+    grid-column: 1/3;
+}
+
+.matlaging {
+    grid-row: 2/4;
+}
+
+.mat {
+    grid-column: 1/2;
+    grid-row: 2/3;
+}
+
+.baking {
+    grid-column: 1/2;
+    grid-row: 3/4;
+}
+
+.Favorittretter {
+    grid-column: 3/5;
+    background-color: rgb(233, 217, 189) !important;
+}
+
+.Favorittretter ul {
+    list-style: disc inside;
+    color: rgb(196, 150, 115);
+}
+
+.balett {
+    grid-row: 3/4;
+    grid-column: 3/4;
+}
+
+.kunst {
+    grid-column: 2/4;
+}
+
+.utstilling {
+    grid-row: 4/5;
+}
+
+@media (max-width: 875px) {
+    .interesse-grid {
+        grid-template-columns: repeat(2, 180px);
+        grid-template-rows: repeat(8, 220px);
+        row-gap: 30px;
+    }
+
+    .interesse-grid>.mat,
+    .baking,
+    .balett,
+    .kunst,
+    .utstilling {
+        grid-column: auto;
+        grid-row: auto;
+        width: 100%;
+    }
+
+    .musikk {
+        grid-column: 1/3;
+    }
+
+    .matlaging {
+        grid-row: 3/5;
+    }
+
+    .Favorittretter {
+        grid-row: 4/6;
+        grid-column: 2/3;
+    }
+
+    .utstilling {
+        grid-column: 1/3;
+
+    }
+}
+
+/* bildegalleri */
+.galleri {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 25px;
+    justify-content: center;
+    margin: 50px;
+}
+
+.galleri img {
+    height: 200px;
+}
+
+@media (max-width: 600px) {
+    .galleri img {
+        height: 140px;
+    }
+
+    .galleri {
+        margin: 40px;
+    }
+}
